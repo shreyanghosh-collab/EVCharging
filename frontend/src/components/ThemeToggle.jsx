@@ -1,0 +1,2 @@
+import {Moon,Sun} from 'lucide-react';import {useEffect,useState} from 'react';
+export default function ThemeToggle(){const [dark,setDark]=useState(()=>localStorage.getItem('ev_theme')==='dark');useEffect(()=>{document.documentElement.dataset.theme=dark?'dark':'light';localStorage.setItem('ev_theme',dark?'dark':'light');},[dark]);return <button className="icon-btn" onClick={()=>setDark(v=>!v)} aria-label="Toggle theme">{dark?<Sun size={18}/>:<Moon size={18}/>}</button>}

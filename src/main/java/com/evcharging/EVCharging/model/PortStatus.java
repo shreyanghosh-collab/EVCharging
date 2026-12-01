@@ -1,0 +1,1 @@
+package com.evcharging.EVCharging.model; public enum PortStatus { AVAILABLE, RESERVED, OCCUPIED, OUT_OF_SERVICE }

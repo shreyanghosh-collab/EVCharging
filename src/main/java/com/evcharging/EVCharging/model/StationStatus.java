@@ -1,0 +1,1 @@
+package com.evcharging.EVCharging.model; public enum StationStatus { PENDING_APPROVAL, APPROVED, REJECTED, ACTIVE, INACTIVE, UNDER_MAINTENANCE }

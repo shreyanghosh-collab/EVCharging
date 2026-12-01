@@ -1,0 +1,1 @@
+package com.evcharging.EVCharging.model; public enum SessionStatus { ACTIVE, COMPLETED, CANCELLED }
